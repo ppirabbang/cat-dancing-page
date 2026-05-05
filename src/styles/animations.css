@@ -1,0 +1,115 @@
+/* 메인 댄싱 애니메이션 */
+@keyframes dance {
+  0%   { transform: translateY(0) rotate(0deg) scale(1); }
+  10%  { transform: translateY(-20px) rotate(-8deg) scale(1.05); }
+  20%  { transform: translateY(-10px) rotate(8deg) scale(1.1); }
+  30%  { transform: translateY(-30px) rotate(-5deg) scale(1.05); }
+  40%  { transform: translateY(-15px) rotate(5deg) scale(1.08); }
+  50%  { transform: translateY(-35px) rotate(0deg) scale(1.12); }
+  60%  { transform: translateY(-15px) rotate(-8deg) scale(1.05); }
+  70%  { transform: translateY(-25px) rotate(8deg) scale(1.08); }
+  80%  { transform: translateY(-10px) rotate(-3deg) scale(1.05); }
+  90%  { transform: translateY(-20px) rotate(3deg) scale(1.02); }
+  100% { transform: translateY(0) rotate(0deg) scale(1); }
+}
+
+/* 꼬리 흔들기 */
+@keyframes tailWag {
+  0%   { transform: rotate(-20deg); }
+  25%  { transform: rotate(20deg); }
+  50%  { transform: rotate(-15deg); }
+  75%  { transform: rotate(15deg); }
+  100% { transform: rotate(-20deg); }
+}
+
+/* 귀 움직임 */
+@keyframes earWiggle {
+  0%   { transform: rotate(0deg); }
+  30%  { transform: rotate(-10deg); }
+  60%  { transform: rotate(10deg); }
+  100% { transform: rotate(0deg); }
+}
+
+/* 눈 깜빡임 */
+@keyframes blink {
+  0%, 90%, 100% { transform: scaleY(1); }
+  95%            { transform: scaleY(0.1); }
+}
+
+/* 음표 떠오르기 */
+@keyframes floatNote {
+  0%   { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(-80px) rotate(20deg); opacity: 0; }
+}
+
+/* 별/스파클 효과 */
+@keyframes sparkle {
+  0%   { transform: scale(0) rotate(0deg); opacity: 0; }
+  50%  { transform: scale(1.2) rotate(180deg); opacity: 1; }
+  100% { transform: scale(0) rotate(360deg); opacity: 0; }
+}
+
+/* 바운스 그림자 */
+@keyframes shadowPulse {
+  0%, 100% { transform: scaleX(1); opacity: 0.4; }
+  50%       { transform: scaleX(0.6); opacity: 0.2; }
+}
+
+/* 배경 파동 */
+@keyframes ripple {
+  0%   { transform: scale(0.8); opacity: 0.6; }
+  100% { transform: scale(2); opacity: 0; }
+}
+
+/* 정지 상태 - 가볍게 숨쉬기 */
+@keyframes idle {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50%       { transform: translateY(-4px) scale(1.02); }
+}
+
+/* 클래스 적용 */
+.dancing {
+  animation: dance 0.8s ease-in-out infinite;
+  will-change: transform;
+}
+
+.idle {
+  animation: idle 2s ease-in-out infinite;
+  will-change: transform;
+}
+
+.tail-dancing {
+  animation: tailWag 0.4s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+.tail-idle {
+  animation: tailWag 2s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+.ear-dancing {
+  animation: earWiggle 0.4s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+.eyes {
+  animation: blink 3s ease-in-out infinite;
+}
+
+.note {
+  animation: floatNote 1.5s ease-out infinite;
+  will-change: transform, opacity;
+}
+
+.sparkle-item {
+  animation: sparkle 1s ease-in-out infinite;
+}
+
+.shadow {
+  animation: shadowPulse 0.8s ease-in-out infinite;
+}
+
+.ripple {
+  animation: ripple 1.5s ease-out infinite;
+}

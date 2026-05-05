@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="200" height="220">
+  <!-- 꼬리 -->
+  <path d="M 110 180 Q 160 190 170 150 Q 175 130 155 125"
+        fill="none" stroke="#FF8C42" stroke-width="12"
+        stroke-linecap="round" id="tail"/>
+
+  <!-- 몸통 -->
+  <ellipse cx="100" cy="160" rx="55" ry="50" fill="#FF8C42"/>
+
+  <!-- 배 (밝은 색) -->
+  <ellipse cx="100" cy="165" rx="32" ry="35" fill="#FFD5A8"/>
+
+  <!-- 앞발 왼쪽 -->
+  <ellipse cx="72" cy="200" rx="16" ry="12" fill="#FF8C42"/>
+  <ellipse cx="72" cy="205" rx="14" ry="8" fill="#FFD5A8"/>
+
+  <!-- 앞발 오른쪽 -->
+  <ellipse cx="128" cy="200" rx="16" ry="12" fill="#FF8C42"/>
+  <ellipse cx="128" cy="205" rx="14" ry="8" fill="#FFD5A8"/>
+
+  <!-- 목 -->
+  <ellipse cx="100" cy="118" rx="28" ry="18" fill="#FF8C42"/>
+
+  <!-- 머리 -->
+  <circle cx="100" cy="90" r="48" fill="#FF8C42"/>
+
+  <!-- 왼쪽 귀 (외부) -->
+  <polygon points="55,55 42,20 75,45" fill="#FF8C42" id="left-ear"/>
+  <!-- 왼쪽 귀 (내부) -->
+  <polygon points="57,52 47,28 70,46" fill="#FF9EAB" id="left-ear-inner"/>
+
+  <!-- 오른쪽 귀 (외부) -->
+  <polygon points="145,55 158,20 125,45" fill="#FF8C42" id="right-ear"/>
+  <!-- 오른쪽 귀 (내부) -->
+  <polygon points="143,52 153,28 130,46" fill="#FF9EAB" id="right-ear-inner"/>
+
+  <!-- 얼굴 무늬 (이마) -->
+  <path d="M 90 65 Q 100 72 110 65" fill="none" stroke="#E06020" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- 눈 흰자 왼쪽 -->
+  <ellipse cx="82" cy="88" rx="13" ry="13" fill="white"/>
+  <!-- 눈 흰자 오른쪽 -->
+  <ellipse cx="118" cy="88" rx="13" ry="13" fill="white"/>
+
+  <!-- 눈동자 왼쪽 -->
+  <ellipse cx="84" cy="89" rx="8" ry="9" fill="#2D5A8E" id="left-eye"/>
+  <!-- 눈동자 오른쪽 -->
+  <ellipse cx="120" cy="89" rx="8" ry="9" fill="#2D5A8E" id="right-eye"/>
+
+  <!-- 동공 왼쪽 -->
+  <ellipse cx="85" cy="90" rx="4" ry="5" fill="#111"/>
+  <!-- 동공 오른쪽 -->
+  <ellipse cx="121" cy="90" rx="4" ry="5" fill="#111"/>
+
+  <!-- 눈 하이라이트 -->
+  <circle cx="87" cy="86" r="2.5" fill="white"/>
+  <circle cx="123" cy="86" r="2.5" fill="white"/>
+
+  <!-- 코 -->
+  <polygon points="100,101 95,107 105,107" fill="#FF6B8A"/>
+
+  <!-- 입 -->
+  <path d="M 95,107 Q 100,114 105,107" fill="none" stroke="#E06020" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 88,110 Q 95,107 100,111" fill="none" stroke="#E06020" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 112,110 Q 105,107 100,111" fill="none" stroke="#E06020" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- 수염 왼쪽 -->
+  <line x1="85" y1="104" x2="45" y2="98" stroke="#888" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="85" y1="108" x2="45" y2="108" stroke="#888" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="85" y1="112" x2="45" y2="118" stroke="#888" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- 수염 오른쪽 -->
+  <line x1="115" y1="104" x2="155" y2="98" stroke="#888" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="115" y1="108" x2="155" y2="108" stroke="#888" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="115" y1="112" x2="155" y2="118" stroke="#888" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- 볼 홍조 -->
+  <ellipse cx="72" cy="98" rx="10" ry="7" fill="#FFB3C1" opacity="0.5"/>
+  <ellipse cx="128" cy="98" rx="10" ry="7" fill="#FFB3C1" opacity="0.5"/>
+</svg>
